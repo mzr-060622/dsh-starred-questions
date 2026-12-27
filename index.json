@@ -1,0 +1,75 @@
+{
+  "format": 1,
+  "title": {
+    "en": "mzr-060622's DSH plugins",
+    "zh": "mzr-060622 的 DSH 插件"
+  },
+  "description": {
+    "en": "Public plugin index for the starred-questions plugin.",
+    "zh": "星标问题插件的公开索引。"
+  },
+  "metadata": {
+    "categories": {
+      "productivity": {
+        "title": {
+          "en": "Productivity",
+          "zh": "效率"
+        }
+      }
+    },
+    "labels": {
+      "bookmarks": {
+        "title": {
+          "en": "Bookmarks",
+          "zh": "书签"
+        }
+      },
+      "questions": {
+        "title": {
+          "en": "Questions",
+          "zh": "提问"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-starred-questions",
+      "title": {
+        "en": "Starred questions",
+        "zh": "星标问题"
+      },
+      "description": {
+        "en": "Add a colored star to important questions in chat and jump back to them from the starred-questions list in the session header. Stars are saved per session on this machine and persist across restarts; jumping requires the Chat view.",
+        "zh": "在对话中给关键问题添加不同颜色的星标，并从会话标题栏的星标列表一键跳回原问题。星标按会话保存在本机，重启后仍然可用；跳转需要处于 Chat 视图。"
+      },
+      "icon": "icon.svg",
+      "author": "mzr-060622",
+      "homepage": "https://github.com/mzr-060622/dsh-starred-questions#readme",
+      "repository": {
+        "url": "https://github.com/mzr-060622/dsh-starred-questions"
+      },
+      "metadata": {
+        "category": "productivity",
+        "labels": [
+          "bookmarks",
+          "questions"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798337866,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/mzr-060622/dsh-starred-questions",
+            "commit": "f5769ddb6c497df0d4cb9aa28674024bd816fabe"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.5"
+          }
+        }
+      ]
+    }
+  ]
+}
