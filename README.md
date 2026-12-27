@@ -5,9 +5,9 @@ Mark important questions in DSH chat with a colored star, then jump back to them
 ## Install / 安装
 
 1. Open **Plugins** in DSH and enable **Custom plugin indexes** under **Experimental plugins**. / 在 DSH 打开「插件」，在「实验性插件」下启用「自定义插件索引」。
-2. Open **Discover**, choose **Add index source**, and add: / 打开「发现」，选择「添加索引源」，填入：
+2. Open **Discover**, choose **Add index source**, and add the repository URL: / 打开「发现」，选择「添加索引源」，填入仓库地址：
 
-   `https://raw.githubusercontent.com/mzr-060622/dsh-starred-questions/main/index.json`
+   `https://github.com/mzr-060622/dsh-starred-questions`
 
 3. Find **Starred questions** and choose **Install**. / 搜索「星标问题」，点击安装。
 

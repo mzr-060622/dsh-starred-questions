@@ -43,7 +43,7 @@
         "en": "Add a colored star to important questions in chat and jump back to them from the starred-questions list in the session header. Stars are saved per session on this machine and persist across restarts; jumping requires the Chat view.",
         "zh": "在对话中给关键问题添加不同颜色的星标，并从会话标题栏的星标列表一键跳回原问题。星标按会话保存在本机，重启后仍然可用；跳转需要处于 Chat 视图。"
       },
-      "icon": "icon.svg",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIj4KICA8cGF0aCBkPSJNOC41IDVoMTlBMy41IDMuNSAwIDAgMSAzMSA4LjV2MTFBMy41IDMuNSAwIDAgMSAyNy41IDIzSDE5bC02LjUgNS41VjIzSDguNUEzLjUgMy41IDAgMCAxIDUgMTkuNXYtMTFBMy41IDMuNSAwIDAgMSA4LjUgNVoiIHN0cm9rZT0iIzJGNkZFRCIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8cGF0aCBkPSJNMTggOS41bDIgNC4xIDQuNS43LTMuMiAzLjEuOCA0LjQtNC4xLTIuMi00LjEgMi4yLjgtNC40LTMuMi0zLjEgNC41LS43TDE4IDkuNVoiIGZpbGw9IiNFOEEyMkMiLz4KPC9zdmc+Cg==",
       "author": "mzr-060622",
       "homepage": "https://github.com/mzr-060622/dsh-starred-questions#readme",
       "repository": {
