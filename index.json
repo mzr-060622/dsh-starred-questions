@@ -55,6 +55,18 @@
       },
       "versions": [
         {
+          "version": "1.0.1",
+          "publishTimestamp": 1798358658,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/mzr-060622/dsh-starred-questions",
+            "commit": "d988d4fb753a2a8f1da96e379399ff8feced719a"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.1"
+          }
+        },
+        {
           "version": "1.0.0",
           "publishTimestamp": 1798337866,
           "source": {
