@@ -1,0 +1,3 @@
+- insert:
+    - id: starred-questions
+      name: 'dsh-starred-questions'

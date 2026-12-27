@@ -1,0 +1,58 @@
+{
+  "name": "dsh-starred-questions",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Star important questions in DSH chat and jump back to them from the session header.",
+  "license": "MIT",
+  "author": "mzr-060622",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "bookmarks",
+    "questions",
+    "star"
+  ],
+  "homepage": "https://github.com/mzr-060622/dsh-starred-questions#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mzr-060622/dsh-starred-questions.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mzr-060622/dsh-starred-questions/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-chat"
+      ]
+    }
+  }
+}

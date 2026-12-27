@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Starred questions",
+    "description": "Add a colored star to important questions in chat and jump back to them from the starred-questions list in the session header. Stars are saved per session on this machine and persist across restarts; jumping requires the Chat view."
+  }
+}
